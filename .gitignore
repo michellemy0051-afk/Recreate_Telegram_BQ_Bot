@@ -1,0 +1,32 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+.env
+.python-version
+.ipynb_checkpoints/
+.pytest_cache/
+logs/
+watcher.py
+
+# Credentials / keys
+*.pem
+*.key
+*.p12
+*.json
+secrets*/ 
+*.sqlite
+.ssh
+
+# Build / misc
+dist/
+build/
+
